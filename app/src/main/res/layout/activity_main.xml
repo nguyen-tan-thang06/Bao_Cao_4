@@ -1,19 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnSV01"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Kiem tra tin dang (Quang)" />
+
+    <Button
+        android:id="@+id/btnSV02"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Tim kiem mon do (Trong)" />
 
     <TextView
-        android:layout_width="wrap_content"
+        android:id="@+id/tvMonDo"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:text="Mon do: Chuot Logitech M185
+Trang thai: Con" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <Button
+        android:id="@+id/btnCon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trang thai: Con" />
+
+    <Button
+        android:id="@+id/btnDaTraoDoi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trang thai: Da trao doi" />
+
+    <Button
+        android:id="@+id/btnDaChoTang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trang thai: Da cho tang" />
+</LinearLayout>
