@@ -1,12 +1,28 @@
 *.iml
-.gradle/
-local.properties
+.gradle
+/local.properties
 .idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
 .DS_Store
-build/
-app/build/
-captures/
-.externalNativeBuild/
-.cxx/
-.kotlin/
-*.log
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local-only build diagnostics and previous patch backups
+*.before-firebase-*.bak
+build*.log
+build*.txt
+
+# CampusShare local patch backups
+.campusshare_patch_backup/
+/CampusShare_fix_*.patch
+/CampusShare_CS01-CS16_*.patch
+/.idea/appInsightsSettings.xml
+*.patch

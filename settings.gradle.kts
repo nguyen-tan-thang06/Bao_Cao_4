@@ -22,5 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BaoCao_4_NguyenTanThang"
+rootProject.name = "BaoCaoCuoiKy"
 include(":app")
+ 
